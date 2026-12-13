@@ -1,0 +1,23 @@
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!*.tfvars.example
+
+# --- Ansible ---
+*.retry
+.vault_pass*
+
+# --- Kubernetes (real secrets never committed) ---
+k8/**/secret.yml
+
+# --- Logs ---
+*.log
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
