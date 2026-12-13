@@ -1,4 +1,4 @@
-# Kyklos — Infra
+# Kyklos — Infrastructure as Code
 
 **Infrastructure code for Kyklos**, a TLS lifecycle management service — AWS provisioning, Kubernetes manifests, server configuration, and deploy pipelines.
 
